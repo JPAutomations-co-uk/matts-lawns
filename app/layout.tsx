@@ -6,8 +6,8 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space-grotesk" });
 
 export const metadata: Metadata = {
-  title: "ChromeWire | Premium Wired Earbuds",
-  description: "Chrome-finished wired earbuds with studio-grade sound. No batteries. No latency. Just pure, uncompressed audio.",
+  title: "Matt's Lawn Mowing | Lawn & Garden Services in Sutton Coldfield & West Midlands",
+  description: "Professional lawn mowing, hedge trimming, turfing and garden maintenance across Sutton Coldfield, North Birmingham, Walsall, West Bromwich, Lichfield and Tamworth. 500+ 5-star reviews.",
 };
 
 export default function RootLayout({

@@ -3,20 +3,20 @@
 @tailwind utilities;
 
 :root {
-  --bg-primary: #0A0A0F;
-  --bg-card: #13131A;
-  --bg-card-hover: #1A1A24;
-  --accent: #C0C0C0;
-  --accent-hover: #E0E0E0;
-  --accent-glow: rgba(192, 192, 192, 0.15);
-  --chrome: #D4D4D8;
-  --chrome-bright: #F0F0F5;
-  --chrome-dark: #71717A;
-  --text-primary: #F4F4F5;
-  --text-secondary: #A1A1AA;
-  --text-tertiary: #71717A;
-  --border: rgba(255, 255, 255, 0.08);
-  --border-hover: rgba(255, 255, 255, 0.15);
+  --bg-primary: #080C08;
+  --bg-card: #0F150F;
+  --bg-card-hover: #161E16;
+  --accent: #4ade80;
+  --accent-hover: #86efac;
+  --accent-glow: rgba(74, 222, 128, 0.15);
+  --green: #4ade80;
+  --green-bright: #bbf7d0;
+  --green-dark: #16a34a;
+  --text-primary: #F0F4F0;
+  --text-secondary: #9CA89C;
+  --text-tertiary: #5A665A;
+  --border: rgba(255, 255, 255, 0.07);
+  --border-hover: rgba(74, 222, 128, 0.2);
 }
 
 body {
@@ -27,7 +27,7 @@ body {
 
 ::selection {
   background: var(--accent);
-  color: #0A0A0F;
+  color: #080C08;
 }
 
 @layer utilities {
